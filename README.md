@@ -3,7 +3,7 @@
 Code, saved forecasts and logs for the manuscript *"Forecasting national antimicrobial resistance: a strictly
 time-ordered benchmark against persistence in European surveillance data"* (Subasree M).
 
-- Archive (Zenodo): https://doi.org/10.5281/zenodo.24192332
+- Archive (Zenodo): https://doi.org/10.5281/zenodo.24740795
 - Repository: https://github.com/msubasree2007-eng/AMR-forecasting
 - Licence: MIT (code). Citation: see `CITATION.cff`.
 
